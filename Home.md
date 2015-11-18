@@ -3,7 +3,7 @@ Welcome to the I2C-Midi Audio-Controler, driving I2C Digital Potentiometers (DIG
 Synoptic Diagram :
 ![](http://www.hamwlan.net/images/preamp-rack/Synoptic_Diagram.JPG)
 
-The limitations are only the Raspberry-Pi-2 I/O limitations (number of available GPIO I/O, number of I2C available buses, number of I2C addresses available for each component to plus on the bus, etc...).
+The limitations are only the Raspberry-Pi-2 I/O limitations (number of available GPIO I/O, number of I2C available buses, quantity of I2C addresses available for each component to plug on the bus, etc...).
 
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
