@@ -3,12 +3,18 @@ Welcome to the I2C-Midi Audio-Controler, driving I2C Digital Potentiometers (DIG
 Can be used for lot of Audio, Hifi, Home Theater, Music Intrumentation projects.
 Mine is for a 19" x 1U electric guitar preamplifier rack, using only valves through all the audio path (7 12AX7 twin Triodes + 3 EF86 Pentodes), from my own schematic diagram, to have "the best guitar valve preamp of the world".   ;-)
 
+My first prototype is here :
+![](http://www.hamwlan.net/images/preamp-rack/Preamp%20Tubes%20Rack%20001.jpg)
+
 This "controler unit" will be used to replace all the "old" analog potentiometers by Rotary Encoders to access to parameters, having virtualy any number of channels, storing them, restoring/recalling them, playing from Midi Pedals or any Midi external software, etc...
 
 Synoptic Diagram :
 ![](http://www.hamwlan.net/images/preamp-rack/Synoptic_Diagram.JPG)
 
 The limitations are only the Raspberry-Pi-2 I/O limitations (number of available GPIO I/O, number of I2C available buses, quantity of I2C addresses available for each component to plug on the bus, etc...).
+
+Few Digipots checked :
+![](http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG)
 
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
