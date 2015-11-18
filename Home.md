@@ -1,5 +1,10 @@
 Welcome to the I2C-Midi Audio-Controler, driving I2C Digital Potentiometers (DIGIPOTS), I2C Bargraphs used as Vu-Meters, I2C Analog Voltmeters for controls, LCD Display for parameters and see current values, using Rotary-Encoders as commands.
 
+Can be used for lot of Audio, Hifi, Home Theater, Music Intrumentation projects.
+Mine is for a 19" electric guitar preamplifier rack, using only valves through all the audio path, from my own schematic diagram, to have "the best guitar valve preamp of the world"  ;-).
+
+This "controler unit" will be used to replace all the "old" analog potentiometers by Rotary Encoders to access to parameters, having virtualy any number of channels, storing them, restoring/recalling them, playing from Midi Pedals or any Midi external software, etc...
+
 Synoptic Diagram :
 ![](http://www.hamwlan.net/images/preamp-rack/Synoptic_Diagram.JPG)
 
@@ -7,4 +12,4 @@ The limitations are only the Raspberry-Pi-2 I/O limitations (number of available
 
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
-Have fun !
+Have fun and good music !
