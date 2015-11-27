@@ -8,8 +8,11 @@ My first prototype is here :
 
 This "controler unit" will be used to replace all the "old" analog potentiometers by Rotary Encoders to access to parameters, having virtualy any number of channels, storing them, restoring/recalling them, playing from Midi Pedals or any Midi external software, etc...
 
-Synoptic Diagram :
-![](http://www.hamwlan.net/images/preamp-rack/Synoptic_Diagram.JPG)
+Digital Synoptic Diagram (logic) :
+![](http://192.168.1.1/images/preamp-rack/Digital%20Controler%20Synoptic%20Diagram.JPG)
+
+Audio Path Synoptic Diagram (analog) :
+![](http://192.168.1.1/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG)
 
 The limitations are only the Raspberry-Pi-2 I/O limitations (number of available GPIO I/O, number of I2C available buses, quantity of I2C addresses available for each component to plug on the bus, etc...).
 
