@@ -19,6 +19,9 @@ The limitations are only the Raspberry-Pi-2 I/O limitations (number of available
 Few Digipots checked :
 ![](http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG)
 
+You can see moving the LED bargraph wen I turn a rotary encoder which is 0dB Centered and Logarythmic, as for a Bass/Treble adjustment :
+https://youtu.be/5XO7_utQYqM
+
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
 Have fun and good music !
