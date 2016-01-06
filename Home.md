@@ -25,6 +25,8 @@ https://youtu.be/5XO7_utQYqM
 2016-01-03 : new feature : you can stack several digipots in serial to make a kind of virtual "SUPERDIGIPOT", offering more steps (more resolution for LOG) and more resistance value.
 ![](http://www.hamwlan.net/images/preamp-rack/serial%20stack%20of%20digipots.JPG)
 
+2016-01-05 : you can have PARALLEL stacked digipots grouped/synchronised in only one SUPERDIGIPOT with only one human command from a single rotary encoder, offering a stereo volume (2 digipots) or a bigger 7.1 volume (8 digipots) as exemple, one digipot for each audio channel.
+
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
 Have fun and good music !
