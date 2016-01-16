@@ -28,6 +28,8 @@ https://youtu.be/5XO7_utQYqM
 2016-01-05 : you can have PARALLEL stacked digipots grouped/synchronised in only one SUPERDIGIPOT with only one human command from a single rotary encoder, offering a stereo volume (2 digipots) or a bigger 7.1 volume (8 digipots) as exemple, one digipot for each audio channel.
 ![](http://www.hamwlan.net/images/preamp-rack/parallel%20stack%20of%20digipots.jpg)
 
+2016-01-16 : digipots and rotary encoders manage now an optional resistance value added between digipot B pin and the analog ground. All "dB" values are corrected regarding that. 
+
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
 Have fun and good music !
