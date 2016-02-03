@@ -33,7 +33,7 @@ Wires... wires...
 
 2016-01-16 : digipots and rotary encoders manage now an optional resistance value added between digipot B pin and the analog ground. All "dB" values are corrected regarding that. 
 
-2016-01-31 : found the time to integrate the Raspberry Pi 2 and 4 new PSU regulators modules into the rack. How the mechanics is more difficult than programming !
+2016-01-31 : found the time to integrate the Raspberry Pi 2 and 4 new PSU regulators modules into the rack. How the mechanic is more difficult than programming !
 ![](http://www.hamwlan.net/images/preamp-rack/Raspi%20and%204%20PSU%20integration.JPG)
 ![](http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG)
 
