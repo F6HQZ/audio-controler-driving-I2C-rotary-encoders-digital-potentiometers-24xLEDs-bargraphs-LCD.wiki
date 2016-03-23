@@ -37,6 +37,9 @@ Wires... wires...
 ![](http://www.hamwlan.net/images/preamp-rack/Raspi%20and%204%20PSU%20integration.JPG)
 ![](http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG)
 
+2016-03-23 : animated GIF showing the valves compression effect 
+![](http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif)
+
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
 Have fun and good music !
