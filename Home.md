@@ -47,6 +47,8 @@ Taken few pictures of the box :
 ![](http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG)
 ![](http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG)
 
+2016-05-12 : Replaced the "old" Raspberry Pi 2 by the new Raspberry Pi 3. Now, my preampl is directly connected to my LAN at starting, and a Bluetooth chip could permit nice things later, wireless music, wireless guitar link, or wireless remote as example.
+
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
 Have fun and good music !
