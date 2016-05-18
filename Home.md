@@ -49,7 +49,7 @@ Taken few pictures of the box :
 ![](http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG)
 ![](http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg)
 
-2016-05-12 : Replaced the "old" Raspberry Pi 2 by the new Raspberry Pi 3. Now, my preampl is directly connected to my LAN at starting, and a Bluetooth chip could permit nice things later, wireless music, wireless guitar link, or wireless remote as example. Is there another valves guitar preamp with wireless SSH included ?
+2016-05-12 : Replaced the "old" Raspberry Pi 2 by the new Raspberry Pi 3. Now, my preampl is directly connected to my WLAN (WiFi) at starting, and a Bluetooth chip could permit nice things later, wireless music, wireless guitar link, or wireless remote as example. Is there another valves guitar preamp with wireless SSH included ?
 
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
