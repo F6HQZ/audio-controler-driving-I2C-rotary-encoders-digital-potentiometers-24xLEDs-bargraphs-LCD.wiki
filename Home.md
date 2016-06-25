@@ -36,6 +36,7 @@ Wires... wires...
 
 2016-03-23 : animated GIF showing the valves compression effect 
 ![](http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif)
+![](http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif)
 
 2016-04-29 : just terminated the rack integration before to show it at Maker Faire Paris tomorrow Saterday April 29th and Sunday May 1st. Hoping lot of visitors and lot of hands to shake !  :-)
 Taken few pictures of the box :
