@@ -7,6 +7,7 @@ This "controler unit" will be used to replace all the "old" analog potentiometer
 
 Digital Synoptic Diagram (logic) :
 ![](http://www.hamwlan.net/images/preamp-rack/Digital%20Controler%20Synoptic%20Diagram.JPG)
+![](http://www.hamwlan.net/images/preamp-rack/Digital%20Controler%20Synoptic%20Diagram.JPG)
 
 Audio Path Synoptic Diagram (analog) :
 ![](http://www.hamwlan.net/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG)
