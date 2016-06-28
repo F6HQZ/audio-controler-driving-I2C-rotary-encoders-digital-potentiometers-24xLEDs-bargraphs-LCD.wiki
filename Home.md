@@ -51,17 +51,17 @@ http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif
 
 2016-04-29 : just terminated the rack integration before to show it at Maker Faire Paris tomorrow Saterday April 29th and Sunday May 1st. Hoping lot of visitors and lot of hands to shake !  :-)
 Taken few pictures of the box :
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG?rand=<%=now()%>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG?rand=<?=rand(1,1000);?>)
 http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG?rand=<%=now()%>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG?rand=<?=rand(1,1000);?>>)
 http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG?rand=<%=now()%>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG?rand=<?=rand(1,1000);?>)
 (http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG?rand=<%=now()%>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG?rand=<?=rand(1,1000);?>)
 http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG?rand=<%=now()%>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG?rand=<?=rand(1,1000);?>)
 http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG
-![Maker Faire Paris](http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg?rand=<%=now()%>)
+![Maker Faire Paris](http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg?rand=<?=rand(1,1000);?>)
 http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg
 
 2016-05-12 : Replaced the "old" Raspberry Pi 2 by the new Raspberry Pi 3. Now, my preampl is directly connected to my WLAN (WiFi) at starting, and a Bluetooth chip could permit nice things later, wireless music, wireless guitar link, or wireless remote as example. Is there another valves guitar preamp with wireless SSH included ?
