@@ -51,15 +51,15 @@ http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif
 
 2016-04-29 : just terminated the rack integration before to show it at Maker Faire Paris tomorrow Saterday April 29th and Sunday May 1st. Hoping lot of visitors and lot of hands to shake !  :-)
 Taken few pictures of the box :
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG?rand=753)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG?753)
 http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG?rand=789)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG?789)
 http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG?rand=456)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG?456)
 (http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG?rand=123)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG?132123)
 http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG?rand=123)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG?123)
 http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG
 ![Maker Faire Paris](http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg?rand=123)
 http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg
