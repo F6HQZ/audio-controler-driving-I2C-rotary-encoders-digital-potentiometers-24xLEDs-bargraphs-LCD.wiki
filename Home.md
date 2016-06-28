@@ -13,7 +13,7 @@ Digital Synoptic Diagram (logic) :
 http://www.hamwlan.net/images/preamp-rack/Digital%20Controler%20Synoptic%20Diagram.JPG
 
 Audio Path Synoptic Diagram (analog) :
-![Audio Synoptic Diagram](http://www.hamwlan.net/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG?nocache=<?php echo time(); ?>)
+![Audio Synoptic Diagram](http://www.hamwlan.net/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG?<?echo time()?>)
 http://www.hamwlan.net/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG
 
 The limitations are only the Raspberry-Pi-2 I/O limitations (number of available GPIO I/O, number of I2C available buses, quantity of I2C addresses available for each component to plug on the bus, etc...).
