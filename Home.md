@@ -19,14 +19,14 @@ http://www.hamwlan.net/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG
 The limitations are only the Raspberry-Pi-2 I/O limitations (number of available GPIO I/O, number of I2C available buses, quantity of I2C addresses available for each component to plug on the bus, etc...).
 
 Few Digipots checked :
-![Digipots](http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG?nocache=<?php echo time(); ?>)
+![Digipots](http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG?nocache=<?rand=<%=now()%)
 http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG
 
 You can see moving the LED bargraph wen I turn a rotary encoder which is 0dB Centered and Logarythmic, as for a Bass/Treble adjustment :
 https://youtu.be/5XO7_utQYqM
 
 Wires... wires...
-![Prototype](http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG?nocache=<?php echo time(); ?>)
+![Prototype](http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG?nocache=<?rand=<%=now()%>)
 http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG
 
 2016-01-03 : new feature : you can stack several digipots in serial to make a kind of virtual "SUPERDIGIPOT", offering more steps (more resolution for LOG) and more resistance value.
@@ -42,7 +42,7 @@ http://www.hamwlan.net/images/preamp-rack/parallel%20stack%20of%20digipots.jpg
 2016-01-31 : found the time to integrate the Raspberry Pi 2 and 4 new PSU regulators modules into the rack. How the mechanic is more difficult than programming !
 ![Raspi Embedded](http://www.hamwlan.net/images/preamp-rack/Raspi%20and%204%20PSU%20integration.JPG?rand=<?=rand(1,1000);?>)
 http://www.hamwlan.net/images/preamp-rack/Raspi%20and%204%20PSU%20integration.JPG
-![Raspi Connectors](http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG?rand=<%=now()%)
+![Raspi Connectors](http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG?rand=<%=now()%>)
 http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG
 
 2016-03-23 : animated GIF showing the valves compression effect 
