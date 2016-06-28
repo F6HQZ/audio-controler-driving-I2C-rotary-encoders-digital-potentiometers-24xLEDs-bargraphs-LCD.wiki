@@ -56,7 +56,7 @@ http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG
 ![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG?nocache=<?php echo time(); ?>)
 http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG
 ![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG?nocache=<?php echo time(); ?>)
-(http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG
+http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG
 ![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG?nocache=<?php echo time(); ?>)
 http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG
 ![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG?nocache=<?php echo time(); ?>)
