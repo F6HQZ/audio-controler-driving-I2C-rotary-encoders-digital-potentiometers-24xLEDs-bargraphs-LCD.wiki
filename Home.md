@@ -19,7 +19,7 @@ http://www.hamwlan.net/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG
 The limitations are only the Raspberry-Pi-2 I/O limitations (number of available GPIO I/O, number of I2C available buses, quantity of I2C addresses available for each component to plug on the bus, etc...).
 
 Few Digipots checked :
-![Digipots](http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG?<?echo time()?>)
+![Digipots](http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG?nocache=<?echo time()?>)
 http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG
 
 You can see moving the LED bargraph wen I turn a rotary encoder which is 0dB Centered and Logarythmic, as for a Bass/Treble adjustment :
@@ -30,11 +30,11 @@ Wires... wires...
 http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG
 
 2016-01-03 : new feature : you can stack several digipots in serial to make a kind of virtual "SUPERDIGIPOT", offering more steps (more resolution for LOG) and more resistance value.
-![Serial Stack Digipots](http://www.hamwlan.net/images/preamp-rack/serial%20stack%20of%20digipots.JPG?<?echo time()?>)
+![Serial Stack Digipots](http://www.hamwlan.net/images/preamp-rack/serial%20stack%20of%20digipots.JPG?nocache=<?echo time()?>)
 http://www.hamwlan.net/images/preamp-rack/serial%20stack%20of%20digipots.JPG
 
 2016-01-05 : you can have PARALLEL stacked digipots grouped/synchronised in only one SUPERDIGIPOT with only one human command from a single rotary encoder, offering a stereo volume (2 digipots) or a bigger 7.1 volume (8 digipots) as exemple, one digipot for each audio channel.
-![Parallel Stack Digipots](http://www.hamwlan.net/images/preamp-rack/parallel%20stack%20of%20digipots.jpg?<?echo time()?>)
+![Parallel Stack Digipots](http://www.hamwlan.net/images/preamp-rack/parallel%20stack%20of%20digipots.jpg?nocache=<?echo time()?>)
 http://www.hamwlan.net/images/preamp-rack/parallel%20stack%20of%20digipots.jpg
 
 2016-01-16 : digipots and rotary encoders manage now an optional resistance value added between digipot B pin and the analog ground. All "dB" values are corrected regarding that. 
@@ -51,7 +51,7 @@ http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif
 
 2016-04-29 : just terminated the rack integration before to show it at Maker Faire Paris tomorrow Saterday April 29th and Sunday May 1st. Hoping lot of visitors and lot of hands to shake !  :-)
 Taken few pictures of the box :
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG?nocache=<?rand=<?=rand(1,1000);?>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG?nocache=<?echo time()?>)
 http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG
 ![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG?nocache=<?rand=<?=rand(1,1000);?>)
 http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG
