@@ -11,6 +11,7 @@ As long as the local image cache at GitHub still corrupted, I recommand you to f
 Digital Synoptic Diagram (logic) :
 ![Logic Synoptic Diagram](http://www.hamwlan.net/images/preamp-rack/Digital%20Controler%20Synoptic%20Diagram.JPG?nocache=<?echo time()?>)
 http://www.hamwlan.net/images/preamp-rack/Digital%20Controler%20Synoptic%20Diagram.JPG
+![Logic Synoptic Diagram](http://www.hamwlan.net/images/preamp-rack/Digital%20Controler%20Synoptic%20Diagram.JPG)
 
 Audio Path Synoptic Diagram (analog) :
 ![Audio Synoptic Diagram](http://www.hamwlan.net/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG?nocache=<?echo time()?>)
