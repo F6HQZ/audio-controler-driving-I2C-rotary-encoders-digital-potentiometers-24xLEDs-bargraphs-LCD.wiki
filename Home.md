@@ -19,49 +19,50 @@ http://www.hamwlan.net/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG
 The limitations are only the Raspberry-Pi-2 I/O limitations (number of available GPIO I/O, number of I2C available buses, quantity of I2C addresses available for each component to plug on the bus, etc...).
 
 Few Digipots checked :
-![Digipots](http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG?<?echo time()?>)
+![Digipots](https://github.com/F6HQZ/audio-controler-driving-I2C-rotary-encoders-digital-potentiometers-24xLEDs-bargraphs-LCD/wiki/Home/_edithttp://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG)
 http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG
 
 You can see moving the LED bargraph wen I turn a rotary encoder which is 0dB Centered and Logarythmic, as for a Bass/Treble adjustment :
+![Bargraph](https://youtu.be/5XO7_utQYqM)
 https://youtu.be/5XO7_utQYqM
 
 Wires... wires...
-![Prototype](http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG?nocache=<?echo time()?>)
+![Prototype](http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG)
 http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG
 
 2016-01-03 : new feature : you can stack several digipots in serial to make a kind of virtual "SUPERDIGIPOT", offering more steps (more resolution for LOG) and more resistance value.
-![Serial Stack Digipots](http://www.hamwlan.net/images/preamp-rack/serial%20stack%20of%20digipots.JPG?nocache=<?echo time()?>)
+![Serial Stack Digipots](http://www.hamwlan.net/images/preamp-rack/serial%20stack%20of%20digipots.JPG)
 http://www.hamwlan.net/images/preamp-rack/serial%20stack%20of%20digipots.JPG
 
 2016-01-05 : you can have PARALLEL stacked digipots grouped/synchronised in only one SUPERDIGIPOT with only one human command from a single rotary encoder, offering a stereo volume (2 digipots) or a bigger 7.1 volume (8 digipots) as exemple, one digipot for each audio channel.
-![Parallel Stack Digipots](http://www.hamwlan.net/images/preamp-rack/parallel%20stack%20of%20digipots.jpg?nocache=<?echo time()?>)
+![Parallel Stack Digipots](http://www.hamwlan.net/images/preamp-rack/parallel%20stack%20of%20digipots.jpg)
 http://www.hamwlan.net/images/preamp-rack/parallel%20stack%20of%20digipots.jpg
 
 2016-01-16 : digipots and rotary encoders manage now an optional resistance value added between digipot B pin and the analog ground. All "dB" values are corrected regarding that. 
 
 2016-01-31 : found the time to integrate the Raspberry Pi 2 and 4 new PSU regulators modules into the rack. How the mechanic is more difficult than programming !
-![Raspi Embedded](http://www.hamwlan.net/images/preamp-rack/Raspi%20and%204%20PSU%20integration.JPG?nocache=<?echo time()?>)
+![Raspi Embedded](http://www.hamwlan.net/images/preamp-rack/Raspi%20and%204%20PSU%20integration.JPG)
 http://www.hamwlan.net/images/preamp-rack/Raspi%20and%204%20PSU%20integration.JPG
-![Raspi Connectors](http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG?nocache=<?echo time()?>)
+![Raspi Connectors](http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG)
 http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG
 
 2016-03-23 : animated GIF showing the valves compression effect 
-![Valve Compression](http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif?nocache=<?echo time()?>)
+![Valve Compression](http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif)
 http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif
 
 2016-04-29 : just terminated the rack integration before to show it at Maker Faire Paris tomorrow Saterday April 29th and Sunday May 1st. Hoping lot of visitors and lot of hands to shake !  :-)
 Taken few pictures of the box :
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG?nocache=<?echo time()?>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG)
 http://www.hamwlan.net/images/preamp-rack/IMG_1921.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG?nocache=<?rand=<?=rand(1,1000);?>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG)
 http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG?rand=<?=rand(1,1000);?>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG)
 http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG?rand=<?=rand(1,1000);?>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG)
 http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG
-![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG?<?echo time()?>)
+![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG)
 http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG
-![Maker Faire Paris](http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg?rand=<?=rand(1,1000);?>)
+![Maker Faire Paris](http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg)
 http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg
 
 2016-05-12 : Replaced the "old" Raspberry Pi 2 by the new Raspberry Pi 3. Now, my preampl is directly connected to my WLAN (WiFi) at starting, and a Bluetooth chip could permit nice things later, wireless music, wireless guitar link, or wireless remote as example. Is there another valves guitar preamp with wireless SSH included ?
