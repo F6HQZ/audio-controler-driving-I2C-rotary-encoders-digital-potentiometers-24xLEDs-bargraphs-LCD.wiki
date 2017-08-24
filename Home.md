@@ -47,7 +47,6 @@ http://www.hamwlan.net/images/preamp-rack/Raspi%20and%204%20PSU%20integration.JP
 http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG
 
 2016-03-23 : animated GIF showing the valves compression effect 
-![Valve Compression](http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif)
 ![push-pull pentodes signal compression](http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif)
 http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif
 
