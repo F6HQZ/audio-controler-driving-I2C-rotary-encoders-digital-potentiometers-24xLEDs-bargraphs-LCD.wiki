@@ -60,7 +60,7 @@ http://www.hamwlan.net/images/preamp-rack/IMG_1926.JPG
 ![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG)
 http://www.hamwlan.net/images/preamp-rack/IMG_1928.JPG
 ![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG)
-http://www.hamwlan.net/images/preamp-rack/IMG_1929.JPG
+http://www.hamwlan.net/images/preamp-rack/IMG_1929-2.JPG
 ![Rack](http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG)
 http://www.hamwlan.net/images/preamp-rack/IMG_1942.JPG
 ![Maker Faire Paris](http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg)
