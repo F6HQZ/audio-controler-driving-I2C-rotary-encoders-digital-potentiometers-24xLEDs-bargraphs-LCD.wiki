@@ -27,7 +27,7 @@ You can see moving the LED bargraph wen I turn a rotary encoder which is 0dB Cen
 http://www.youtube.com/watch?v=5XO7_utQYqM
 
 Wires... wires...
-![Prototype](http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG)
+![Prototype](http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338-2.JPG)
 http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG
 
 2016-01-03 : new feature : you can stack several digipots in serial to make a kind of virtual "SUPERDIGIPOT", offering more steps (more resolution for LOG) and more resistance value.
