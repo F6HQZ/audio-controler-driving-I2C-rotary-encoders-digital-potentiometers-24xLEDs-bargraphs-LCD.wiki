@@ -19,7 +19,7 @@ http://www.hamwlan.net/images/preamp-rack/Audio%20Path%20Synoptic%20Diagram.JPG
 The limitations are only the Raspberry-Pi-2 I/O limitations (number of available GPIO I/O, number of I2C available buses, quantity of I2C addresses available for each component to plug on the bus, etc...).
 
 Few Digipots checked :
-![Digipots](https://github.com/F6HQZ/audio-controler-driving-I2C-rotary-encoders-digital-potentiometers-24xLEDs-bargraphs-LCD/wiki/Home/_edithttp://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG)
+![Digipots](http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG)
 http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG
 
 You can see moving the LED bargraph wen I turn a rotary encoder which is 0dB Centered and Logarythmic, as for a Bass/Treble adjustment :
