@@ -23,8 +23,8 @@ Few Digipots checked :
 http://www.hamwlan.net/images/preamp-rack/SOC28%20and%20SOC16%20adapters%20for%20DIGIPOTS.JPG
 
 You can see moving the LED bargraph wen I turn a rotary encoder which is 0dB Centered and Logarythmic, as for a Bass/Treble adjustment :
-![Bargraph](https://youtu.be/5XO7_utQYqM)
-https://youtu.be/5XO7_utQYqM
+![Bargraph](http://www.youtube.com/watch?v=5XO7_utQYqM)
+http://www.youtube.com/watch?v=5XO7_utQYqM
 
 Wires... wires...
 ![Prototype](http://www.hamwlan.net/images/preamp-rack/prototype%20IMG_0338.JPG)
