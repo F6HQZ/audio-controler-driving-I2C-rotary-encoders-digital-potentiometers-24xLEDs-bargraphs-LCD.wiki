@@ -47,7 +47,7 @@ http://www.hamwlan.net/images/preamp-rack/Raspi%20and%204%20PSU%20integration.JP
 http://www.hamwlan.net/images/preamp-rack/Raspi%20connectors.JPG
 
 2016-03-23 : animated GIF showing the valves compression effect 
-![push-pull pentodes signal compression](http://www.hamwlan.net/images/preamp-rack/Valve Compression Animated.gif)
+![push-pull pentodes signal compression](http://www.hamwlan.net/images/preamp-rack/Valve%20Compression%20Animated.gif)
 http://www.hamwlan.net/images/preamp-rack/Valve%20Compression.gif
 
 2016-04-29 : just terminated the rack integration before to show it at Maker Faire Paris tomorrow Saterday April 29th and Sunday May 1st. Hoping lot of visitors and lot of hands to shake !  :-)
