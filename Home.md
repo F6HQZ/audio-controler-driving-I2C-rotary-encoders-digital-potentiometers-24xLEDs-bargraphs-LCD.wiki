@@ -71,6 +71,10 @@ http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202016.jpg
 ![Maker Faire Paris 2017](http://www.hamwlan.net/images/preamp-rack/MakerFaireParis2017.jpg)
 http://www.hamwlan.net/images/preamp-rack/Maker%20Faire%20Paris%202017.jpg
 
+![Maker Faire Paris 2018 #1](https://scontent-cdt1-1.xx.fbcdn.net/v/t1.0-9/46908891_10156360545978451_6235689633527627776_o.jpg?_nc_cat=101&_nc_ht=scontent-cdt1-1.xx&oh=56e92eb723d68ebb19634f74aa28f30b&oe=5CDFF67A)
+
+![Maker Faire Paris 2018 #2](https://scontent-cdt1-1.xx.fbcdn.net/v/t1.0-9/46766841_10156360545998451_2289462699731451904_o.jpg?_nc_cat=109&_nc_ht=scontent-cdt1-1.xx&oh=f5180e1f57b3019695d52a7125df86d9&oe=5CDED3DB)
+
 Any questions, corrections, suggestions to f6hqz-m@hamwlan.net
 
 Have fun and good music !
